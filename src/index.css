@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'doc';
+  src: url('../src/assets/fonts/FoundersGrotesk-Regular.otf') format('opentype');
+}
+
+
+@theme {
+  --font-founders: 'doc', 'sans-serif';
+}
+::selection {
+  background-color: orange;
+  color: black;
+}
